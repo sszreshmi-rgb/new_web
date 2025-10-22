@@ -1,15 +1,56 @@
-<!doctype html>
-<html lang="hi">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Torahi</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="hero">
-    <h1 class="logo">Torahi</h1>
-    <p class="sub">Ek simple, modern CSS design</p>
-  </div>
-</body>
-</html>
+/* 🌈 Beautiful Style for Your Web Page */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #a2d9ff, #f9e79f);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+h1 {
+  color: #2e4053;
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 20px 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  animation: float 3s ease-in-out infinite;
+}
+
+p {
+  color: #1f3b4d;
+  font-size: 20px;
+  margin-top: 15px;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 10px 20px;
+  border-radius: 15px;
+}
+
+/* 🌟 Button Style */
+button {
+  margin-top: 30px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background-color: #3498db;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #1abc9c;
+  transform: scale(1.1);
+}
+
+/* ✨ Floating Animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+  100% { transform: translateY(0px); }
+}
